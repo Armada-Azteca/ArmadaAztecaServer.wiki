@@ -10,7 +10,7 @@ En general el consejo se encargará de ayudarnos a tomar la decisiones important
 **Opcionalmente se pueden asignar estas tareas:**
 
 - Proponer y mandar scripts para el server
-- Admins de algunas seccuiobnes de la pagina web
+- Admins de algunas secciones de la pagina web
 - Admins de la pagina de facebook y twitter
 
 
