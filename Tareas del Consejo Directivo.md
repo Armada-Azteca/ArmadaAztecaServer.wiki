@@ -15,3 +15,5 @@ En general el consejo se encargará de ayudarnos a tomar la decisiones important
 
 
 Algo que aplica en general es que tratare de mantener un numero de personas pequeño para estar en contacto seguido y principalmente que sean de confianza absoluta. No serán GMs ni nada por el estilo y solo es un puesto para personas que quieran ayudar a que armada siga vivo ahora que casi no nos podemos conectar Isa y yo, serán como nuestros ojos.
+
+También cabe aclarar que todas las tareas son para ayudarnos, es decir en todo momento Lady Morrigan y Yo (Bala) haremos todas las tareas esas asi como lo hemos venido haciendo y tenemos la palabra final.
