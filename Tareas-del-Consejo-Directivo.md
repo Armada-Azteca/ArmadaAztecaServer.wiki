@@ -1,1 +1,0 @@
-En general el consejo se encargará de ayudarnos a tomar la decisiones importantes que tienen que ver con armada y ademas de ayudarnos a reportar bugs de manera seria y tener armada chingón.
