@@ -1,1 +1,5 @@
-Welcome to the Armada-Azteca wiki!
+Que onda morros, pues este sera el repositorio externo de Armada Azteca. Como mucha información que se maneje puede afectar el server, la pagina, el hoster o cualquier cosa relacionada con armada, por eso necesitamos algún sitio y hoster externos, github es perfecto para esto, aquí se puede dar seguimiento a bugs, mejoras, compartir archivos y muchas otras cosas.
+
+Estos son los links con mas informacion: 
+
+[[Tareas del Consejo Directivo]]
