@@ -1,0 +1,1 @@
+Ya que los miembros del consejo seran players que estan conectados mucho tiempo en armada y serán de confianza, nosotros vamos a tomar sus propuestas para elegir a los gms, haremos votacion entre todos y asi es como se eligira alguien de gm o si ustedes como miembros del consejo detectan que estan haciendo mal uso del gm, pues también tendran voto para quitarlos del puesto.
