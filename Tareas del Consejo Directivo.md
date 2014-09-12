@@ -5,7 +5,7 @@ En general el consejo se encargará de ayudarnos a tomar la decisiones important
 - [[Ayudar en la toma de decisiones sobre items/quests nuevas]]
 - [[Ayudar a elegir GMs]]
 - [[Reportar bugs del server aqui en github]]
-- Reportar bugs o correcciones necesarias para la pagina
+- [[Reportar bugs o correcciones necesarias para la pagina]]
 
 **Opcionalmente se pueden asignar estas tareas:**
 
