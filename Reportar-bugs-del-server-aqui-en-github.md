@@ -1,0 +1,3 @@
+Asi como esta indicado en la pagina principal, el consejo tendra acceso al repositorio de armada aqui en github para poder dar de alta "issues" o bugs y yo voy a checar seguido esta pagina para irlos arreglado.
+
+Como una caracteriztica de las personas que eliga es que no sean pendejas, no les voy a explicar como hacer eso de reportar bugs aqui en esta pagina, es muy facil y yo he reportado algunos bugs, asi que si se van a la seccion de "issues" de este proyecto veran los ejemplos. Ahi en esa pagina se pueden filtar por categorias (quest, items, bugs y otros), por el estado(cerrado, abierto) y otras opciones que ya ustedes exploraran y aprenderán a usar. Y si tienen dudas podran preguntarme.
