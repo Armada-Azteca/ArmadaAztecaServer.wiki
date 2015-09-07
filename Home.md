@@ -5,5 +5,7 @@ Estos son los links con mas informacion:
 - [[Tareas del Consejo Directivo]]
 - [[Mini Tutorial de GitHUB]]
 
-Un Link muy recomendado para leer sobre lua, esto es solo las cosas básicas del lenguaje, y solo las primeras partes son importantes. 
+# Un Link muy recomendado para leer sobre lua, esto es solo las cosas básicas del lenguaje, y solo las primeras partes son importantes. 
+
 [Manual Lua](http://www.lua.org/manual/5.1/es/manual.html)
+
