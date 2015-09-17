@@ -1,6 +1,6 @@
 ## Aqui Lista de Todas las Funciones Disponibles
 
-[ "get" functions
+"get" functions
 	Introduction
 		These functions will return a requested string or value.
 
@@ -670,5 +670,3 @@
 		queryTileAddThing(uid, pos, <optional> flags)
 		playerLearnInstantSpell(cid, name)
 		canPlayerLearnInstantSpell(cid, name)
-		
-]
