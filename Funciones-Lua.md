@@ -1,4 +1,4 @@
-## Aqui Lista de Todas las Funciones Disponibles
+Aqui Lista de Todas las Funciones Disponibles
 
 ###Funciones "get"
 Estas Funciones regresan un valor numerico o string
