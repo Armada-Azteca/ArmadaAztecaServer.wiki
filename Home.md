@@ -11,3 +11,4 @@ Un Link muy recomendado para leer sobre lua, esto es solo las cosas básicas del
  
 [Manual Lua](http://www.lua.org/manual/5.1/es/manual.html)
 
+[[Funciones Lua]]
