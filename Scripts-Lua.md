@@ -48,6 +48,11 @@ El server que usamos para levantar armada, tiene ciertas limitaciones y reglas y
 Cada uno de los elemntos que describo arriba, tiene diferentes componentes, en practicamente todos los casos son 2:
 * Una definicion del elemento en el archivo XML correspondiente
 * Un script LUA que tiene el codigo de lo que el elemento va a hacer.
+
 Y en algunos casos, tambien se tiene:
 * Libreria
 Esto de la libreria no es mas que un chingo de funciones ya echas, que pueden ser usadas por tus scripts. 
+
+
+
+Despues de todo ese choro, pasamos a ver cada uno de los componentes
