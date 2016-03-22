@@ -1,6 +1,9 @@
 Creo que este es de lo mas sencillo de crear, ya que un monster basico, lo unico que necesita es un archivo de XML y listo, no hay necesidad de crear scripts de Lua ni nada por el estilo. Este es de los elementos que contiene 2 componentes, un XML para definir el monster en el server, donde practicamente lo unico que le vamos a decir es el nombre del monster y donde esta su archivo principal y finalmente el XML que va a tener todas las caracterizticas del monster. Asi que empezamos:
+
 ### Elementos
+
 * XML de definicion
+
  Este archivo se encuentra dentro de la carpeta de: *data/monsters/monsters.xml* y cada linea representa 1 monster, la linea debe ser algo asi como:
 ```xml
 <monster name="Amazon" file="amazon.xml"/>
