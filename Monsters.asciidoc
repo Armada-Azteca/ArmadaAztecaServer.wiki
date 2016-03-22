@@ -4,8 +4,10 @@ Creo que este es de lo mas sencillo de crear, ya que un monster basico, lo unico
 
 ### XML de definicion
 
-Este archivo se encuentra dentro de la carpeta de: *data/monsters/monsters.xml* y cada linea representa 1 monster, la linea debe ser algo asi como:
+Este archivo se encuentra dentro de la carpeta de: *data/monster/monsters.xml* y cada linea representa 1 monster, la linea debe ser algo asi como:
 
 ```xml
 <monster name="Amazon" file="amazon.xml"/>
 ```
+
+Creo que no necesita explicacion, simplemente el nombre del monster, respetando mayusculas y minusculas y el archivo que contiene todas sus caracterizticas, que quede claro que el archivo monsters.xml debe tener todos los monsters definidos en el server, pero en este ejemplo solo muestro una linea para que vean que cosas hay que poner a la hora de crear un nuevo monster.
