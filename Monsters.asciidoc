@@ -3,7 +3,8 @@ Creo que este es de lo mas sencillo de crear, ya que un monster basico, lo unico
 ### Elementos
 
 * XML de definicion
- Este archivo se encuentra dentro de la carpeta de: *data/monsters/monsters.xml* y cada linea representa 1 monster, la linea debe ser algo asi como:
+
+Este archivo se encuentra dentro de la carpeta de: *data/monsters/monsters.xml* y cada linea representa 1 monster, la linea debe ser algo asi como:
 
 ```xml
 <monster name="Amazon" file="amazon.xml"/>
