@@ -43,6 +43,8 @@ El server que usamos para levantar armada, tiene ciertas limitaciones y reglas y
 * Actions
 * Spells
 * Weapons
+* NPCs
+* Monsters
 
 ### Componentes
 Cada uno de los elemntos que describo arriba, tiene diferentes componentes, en practicamente todos los casos son 2:
