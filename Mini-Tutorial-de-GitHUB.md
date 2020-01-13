@@ -9,14 +9,14 @@ No pienso explicar con mucho detalle como usar la pagina, porque nada como apren
 
 - Una vez, que lo encontraron les recomiendo que le den **"Watch"**, para que así cada que entren a github con su usuario, puedan ver notificaciones en la barra superior derecha cada que haya algo nuevo, ya sea un comentario, un issue nuevo, una pregunta o lo que sea.
 
-[![Pagina principal del proyecto de Armada] (http://i.imgur.com/bg0afpp.png)](http://i.imgur.com/bg0afpp.png)
+[![Pagina principal del proyecto de Armada](http://i.imgur.com/bg0afpp.png)](http://i.imgur.com/bg0afpp.png)
 
 
 ***
 
 - Tal y como lo indica en la imagen anterior la seccion principal que usaremos aqui es la que se llama **"issues"**, esto es como un foro, asi que cada issue es en realidad un post, hize unas etiequetas para diferenciar si el post se refiere a un bug, un item, una idea o lo que sea, si es necesario luego creare mas. Ya que entran a la seccion de issues, asi se ve: 
 
-[![Pagina principal de issues] (http://i.imgur.com/YOr4J6u.png)](http://i.imgur.com/YOr4J6u.png)
+[![Pagina principal de issues](http://i.imgur.com/YOr4J6u.png)](http://i.imgur.com/YOr4J6u.png)
 
 
 ***
@@ -24,4 +24,4 @@ No pienso explicar con mucho detalle como usar la pagina, porque nada como apren
 - Ya para terminar, esta es la barrita que les mencionaba que cuando le den **Watch** a algun proyecto adentro de github, cada que haya algo en ese proyecto, aqui veran las notificaciones
 
 
-[![Barra de notificaciones] (http://i.imgur.com/YABYeIX.png)](http://i.imgur.com/YABYeIX.png)
+[![Barra de notificaciones](http://i.imgur.com/YABYeIX.png)](http://i.imgur.com/YABYeIX.png)
