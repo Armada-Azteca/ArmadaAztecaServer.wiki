@@ -1,0 +1,1 @@
+Aqui explicaremos como funcionan las temproadas que serviran para acumular puntos y se resetean en cada temporada
