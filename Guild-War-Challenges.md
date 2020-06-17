@@ -10,7 +10,7 @@ Aqui explicaremos los challenges que estaran disponibles para las guild wars.
 
 | Reto           | Frecuencia/Horario | Puntos | Notificacion        |
 |----------------|--------------------|--------|---------------------|
-| Traer Items 1  | 3 veces por semana | 20     | Broadcast           |
+| Best Looter  | 3 veces por semana | 20     | Broadcast           |
 | Serie bo5 Banderas | 1 vez por semana   | 60     | Discord y Broadcast |
 
 
